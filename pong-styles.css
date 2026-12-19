@@ -100,7 +100,7 @@ body {
   right: 1%;
 }
 canvas {
-    background-image: url("Nike.jpg");
+    background-image: url("nike.jpg");
     background-size: cover;
     background-position: center;
 }
